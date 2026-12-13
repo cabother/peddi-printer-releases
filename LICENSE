@@ -1,0 +1,106 @@
+LICENÇA DE USO DE SOFTWARE - PIZZARIA SYSTEM PRINTER AGENT
+
+Copyright (c) 2026 [RAZÃO SOCIAL DO TITULAR], inscrita no CNPJ sob o
+nº [CNPJ]. Todos os direitos reservados.
+
+Este documento regula o uso do Pizzaria System Printer Agent ("Agente"): o
+programa que roda no computador do estabelecimento e imprime os pedidos do
+Pizzaria System ("Serviço") nas impressoras do estabelecimento, incluindo
+executáveis, scripts de instalação e documentação que o acompanham. Ao
+instalar ou usar o Agente, você ("Usuário") concorda com estes termos. Se não
+concordar, não instale nem use o Agente.
+
+1. LICENÇA
+
+1.1. O titular concede ao Usuário uma licença pessoal, não exclusiva,
+intransferível, sem direito de sublicenciar e revogável para instalar e usar
+o Agente exclusivamente nos computadores do próprio estabelecimento, com a
+única finalidade de imprimir os pedidos e demais documentos gerados pelo
+Serviço.
+
+1.2. A licença só vale enquanto o Usuário tiver uma conta ativa no Serviço e
+estiver em dia com os Termos de Uso do Serviço. Encerrada a conta, a licença
+termina automaticamente.
+
+1.3. A licença não tem custo adicional: está incluída no uso do Serviço.
+
+2. RESTRIÇÕES
+
+O Usuário não pode, direta ou indiretamente:
+
+a) copiar o Agente, exceto para instalá-lo nos computadores do próprio
+   estabelecimento e manter cópias de segurança;
+b) vender, alugar, emprestar, sublicenciar, distribuir ou disponibilizar o
+   Agente a terceiros, inclusive em sites, repositórios ou pacotes próprios;
+c) modificar, adaptar, traduzir ou criar obras derivadas do Agente;
+d) fazer engenharia reversa, descompilar ou desmontar o Agente, ou tentar
+   obter o seu código-fonte, salvo nos limites expressamente permitidos pela
+   legislação aplicável;
+e) usar o Agente com outro sistema que não o Serviço, ou para burlar limites,
+   controles de acesso ou cobranças do Serviço;
+f) remover ou alterar avisos de direitos autorais, marcas ou deste
+   documento.
+
+3. PROPRIEDADE
+
+O Agente é protegido pela legislação de direitos autorais e de software (Lei
+nº 9.609/1998 e Lei nº 9.610/1998). Esta licença não transfere ao Usuário
+nenhum direito de propriedade sobre o Agente, suas marcas ou seu
+código-fonte; todos os direitos não concedidos expressamente ficam
+reservados ao titular.
+
+4. ATUALIZAÇÕES
+
+O titular pode lançar novas versões do Agente a qualquer momento. Versões
+antigas podem deixar de funcionar com o Serviço; o Usuário deve manter o
+Agente atualizado. Estes termos valem para as atualizações, salvo se
+acompanhadas de outra licença.
+
+5. COMPONENTES DE TERCEIROS
+
+O Agente inclui componentes de código aberto de terceiros, listados no
+arquivo THIRD_PARTY_NOTICES.txt e regidos pelas respectivas licenças. Nada
+nesta licença restringe os direitos que essas licenças garantem sobre os
+próprios componentes.
+
+6. DADOS
+
+Para funcionar, o Agente se comunica com o Serviço usando o token gerado no
+painel: busca os documentos a imprimir e informa a situação das impressoras
+(conectada ou não), a versão do Agente e o resultado de cada impressão. O
+tratamento desses dados segue os Termos de Uso e a política de privacidade
+do Serviço. O token é sigiloso e de responsabilidade do Usuário.
+
+7. GARANTIA
+
+O Agente é fornecido "no estado em que se encontra". Na máxima extensão
+permitida pela lei, o titular não garante que o Agente funcione sem
+interrupções ou erros, nem que seja compatível com todas as impressoras,
+sistemas operacionais ou redes. Os direitos do Usuário previstos em lei que
+não possam ser afastados por contrato continuam valendo.
+
+8. RESPONSABILIDADE
+
+Na máxima extensão permitida pela lei, o titular não responde por danos
+indiretos, lucros cessantes, perda de vendas ou de dados decorrentes do uso
+ou da impossibilidade de uso do Agente, inclusive falhas de impressão,
+impressoras desligadas, sem papel ou mal configuradas, falta de energia ou
+de internet. A responsabilidade total do titular relacionada ao Agente fica
+limitada ao previsto nos Termos de Uso do Serviço.
+
+9. TÉRMINO
+
+O titular pode encerrar esta licença se o Usuário descumprir qualquer
+destes termos. Com o término, o Usuário deve desinstalar o Agente e apagar
+as cópias que tiver.
+
+10. LEI E FORO
+
+Esta licença é regida pelas leis da República Federativa do Brasil. Fica
+eleito o foro da comarca de [CIDADE/UF] para resolver questões dela
+decorrentes, ressalvado o foro do domicílio do Usuário quando a lei
+assegurar essa escolha.
+
+11. CONTATO
+
+Dúvidas sobre esta licença: [E-MAIL DE CONTATO].
