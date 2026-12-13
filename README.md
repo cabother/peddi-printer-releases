@@ -13,13 +13,64 @@ Este repositório só publica as versões prontas para instalar. O código-fonte
 
 Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https://github.com/cabother/printer-agent-releases/releases).
 
-## Instalação
+## Antes de começar
 
-1. Baixe o arquivo do seu sistema. No Windows, extraia o zip em `C:\PizzariaAgent`.
-2. Abra o agente (no Windows, clique com o botão direito em `agent.exe` > **Executar como administrador**). O navegador abre o assistente de configuração.
-3. Siga as etapas: pizzaria, token do agente (gerado no painel em **Configurações > Impressora**), impressora, teste e concluir.
+- O token do agente: no painel, **Configurações > Impressora > Gerar token** (só o dono vê essa opção).
+- O endereço da API e o slug da pizzaria (o final do link do cardápio digital).
+- A impressora térmica ligada no cabo USB ou no cabo de rede (na mesma rede do computador).
 
-O passo a passo completo está no `README-INSTALL.md`, que vem dentro do zip.
+## Instalação no Windows
+
+1. Baixe o `pizza-printer-agent-windows.zip` e extraia em `C:\PizzariaAgent`.
+2. Clique com o botão direito em `agent.exe` > **Executar como administrador**. O navegador abre o assistente de configuração.
+3. Siga as etapas: pizzaria, token, impressora, página de teste, ajustes e concluir (deixe marcado **Instalar e iniciar como serviço**).
+
+O agente passa a rodar como serviço e liga junto com o computador. O passo a passo completo está no `README-INSTALL.md`, que vem dentro do zip.
+
+## Instalação no Linux (Ubuntu e derivados)
+
+1. Baixe o `agent-linux-amd64`.
+2. No terminal, coloque o agente numa pasta fixa e abra o assistente:
+
+   ```bash
+   mkdir -p ~/pizzaria-agent
+   mv ~/Downloads/agent-linux-amd64 ~/pizzaria-agent/agent
+   chmod +x ~/pizzaria-agent/agent
+   ~/pizzaria-agent/agent
+   ```
+
+   O navegador abre o assistente. Se não abrir, copie o endereço `http://127.0.0.1:9000/setup?key=...` que aparece no terminal.
+3. Siga as etapas e conclua com **Instalar e iniciar como serviço**. O agente vira um serviço de usuário do systemd:
+
+   ```bash
+   systemctl --user status pizzaria-printer-agent
+   ```
+
+4. Para o serviço subir junto com o computador, mesmo sem ninguém fazer login, rode uma vez:
+
+   ```bash
+   sudo loginctl enable-linger $USER
+   ```
+
+5. Impressora no cabo USB (`/dev/usb/lp0`): dê permissão ao seu usuário e entre de novo na sessão. Impressora de rede não precisa disso.
+
+   ```bash
+   sudo usermod -aG lp $USER
+   ```
+
+Para mudar a configuração depois: `~/pizzaria-agent/agent --setup`. Para remover o serviço: `~/pizzaria-agent/agent --uninstall`.
+
+## Mais de uma impressora ou mais de um computador
+
+Se a pizzaria cadastrou no painel o Balcão e setores como o Bar, o assistente mostra uma linha para cada impressora: escolha o aparelho de cada uma neste computador. Com o bar em outro computador, instale o agente lá também e marque **Não atender neste PC** nas impressoras que não são daquele computador.
+
+## Conferir o download
+
+Cada versão traz o `SHA256SUMS.txt`. No Linux: `sha256sum -c SHA256SUMS.txt --ignore-missing`.
+
+## macOS
+
+Ainda não há versão para macOS.
 
 ## Licença
 
