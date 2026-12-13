@@ -1,6 +1,6 @@
-# Pizzaria System - Agente de impressão
+# Pizzaria System - Conector de impressora
 
-Downloads do agente de impressão do Pizzaria System. O agente roda no computador da pizzaria (ou do bar/restaurante) e imprime os pedidos do sistema nas impressoras térmicas, inclusive as ligadas no cabo de rede.
+Downloads do Conector de impressora do Pizzaria System. O conector roda no computador da pizzaria (ou do bar/restaurante) e imprime os pedidos do sistema nas impressoras térmicas, inclusive as ligadas no cabo de rede.
 
 Este repositório só publica as versões prontas para instalar. O código-fonte não é público.
 
@@ -15,22 +15,21 @@ Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https:/
 
 ## Antes de começar
 
-- O token do agente: no painel, **Configurações > Impressora > Gerar token** (só o dono vê essa opção).
-- O endereço da API e o slug da pizzaria (o final do link do cardápio digital).
+- Acesso de dono ao painel: em **Configurações > Impressora**, gere um token e clique em **Copiar configuração do conector**.
 - A impressora térmica ligada no cabo USB ou no cabo de rede (na mesma rede do computador).
 
 ## Instalação no Windows
 
 1. Baixe o `pizza-printer-agent-windows.zip` e extraia em `C:\PizzariaAgent`.
 2. Clique com o botão direito em `agent.exe` > **Executar como administrador**. O navegador abre o assistente de configuração.
-3. Siga as etapas: pizzaria, token, impressora, página de teste, ajustes e concluir (deixe marcado **Instalar e iniciar como serviço**).
+3. Cole a configuração copiada no painel (Ctrl+V) e siga as etapas: impressora, página de teste, ajustes e concluir (deixe marcado **Instalar e iniciar como serviço**).
 
-O agente passa a rodar como serviço e liga junto com o computador. O passo a passo completo está no `README-INSTALL.md`, que vem dentro do zip.
+O conector passa a rodar como serviço e liga junto com o computador. O passo a passo completo está no `README-INSTALL.md`, que vem dentro do zip.
 
 ## Instalação no Linux (Ubuntu e derivados)
 
 1. Baixe o `agent-linux-amd64`.
-2. No terminal, coloque o agente numa pasta fixa e abra o assistente:
+2. No terminal, coloque o conector numa pasta fixa e abra o assistente:
 
    ```bash
    mkdir -p ~/pizzaria-agent
@@ -40,7 +39,7 @@ O agente passa a rodar como serviço e liga junto com o computador. O passo a pa
    ```
 
    O navegador abre o assistente. Se não abrir, copie o endereço `http://127.0.0.1:9000/setup?key=...` que aparece no terminal.
-3. Siga as etapas e conclua com **Instalar e iniciar como serviço**. O agente vira um serviço de usuário do systemd:
+3. Cole a configuração copiada no painel, siga as etapas e conclua com **Instalar e iniciar como serviço**. O conector vira um serviço de usuário do systemd:
 
    ```bash
    systemctl --user status pizzaria-printer-agent
@@ -62,7 +61,7 @@ Para mudar a configuração depois: `~/pizzaria-agent/agent --setup`. Para remov
 
 ## Mais de uma impressora ou mais de um computador
 
-Se a pizzaria cadastrou no painel o Balcão e setores como o Bar, o assistente mostra uma linha para cada impressora: escolha o aparelho de cada uma neste computador. Com o bar em outro computador, instale o agente lá também e marque **Não atender neste PC** nas impressoras que não são daquele computador.
+Se a pizzaria cadastrou no painel o Balcão e setores como o Bar, o assistente mostra uma linha para cada impressora: escolha o aparelho de cada uma neste computador. Com o bar em outro computador, instale o conector lá também e marque **Não atender neste PC** nas impressoras que não são daquele computador.
 
 ## Conferir o download
 
@@ -74,4 +73,4 @@ Ainda não há versão para macOS.
 
 ## Licença
 
-O agente é software proprietário, licenciado só para uso com o Pizzaria System: veja [LICENSE](LICENSE). Ele inclui componentes de código aberto de terceiros, listados com as respectivas licenças em [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+O conector é software proprietário, licenciado só para uso com o Pizzaria System: veja [LICENSE](LICENSE). Ele inclui componentes de código aberto de terceiros, listados com as respectivas licenças em [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
