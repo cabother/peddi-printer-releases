@@ -8,9 +8,8 @@ Este repositório só publica as versões prontas para instalar. O código-fonte
 
 | Sistema | Arquivo |
 |---|---|
-| Windows 10/11 (instalador) | [peddi-setup.exe](https://github.com/cabother/peddi-printer-releases/releases/latest/download/peddi-setup.exe) |
+| Windows 10/11 | [peddi-printer-agent-windows.zip](https://github.com/cabother/peddi-printer-releases/releases/latest/download/peddi-printer-agent-windows.zip) |
 | Linux (64 bits) | [agent-linux-amd64](https://github.com/cabother/peddi-printer-releases/releases/latest/download/agent-linux-amd64) |
-| Windows (instalação manual) | [peddi-printer-agent-windows.zip](https://github.com/cabother/peddi-printer-releases/releases/latest/download/peddi-printer-agent-windows.zip) |
 
 Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https://github.com/cabother/peddi-printer-releases/releases).
 
@@ -21,17 +20,18 @@ Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https:/
 
 ## Instalação no Windows
 
-1. Baixe o `peddi-setup.exe` e abra.
-2. Se aparecer **O Windows protegeu o computador**, clique em **Mais informações** e depois em **Executar assim mesmo**. Confirme com **Sim** quando o Windows pedir permissão.
-3. Clique em **Avançar** até **Concluir**. O navegador abre o assistente de configuração.
-4. Cole a configuração copiada no painel (Ctrl+V) e siga as etapas: impressora, página de teste, ajustes e concluir (deixe marcado **Instalar e iniciar como serviço**).
+1. Baixe o `peddi-printer-agent-windows.zip`.
+2. Antes de extrair, clique com o botão direito no zip > **Propriedades**, marque **Desbloquear** e clique em **OK**.
+3. Extraia o zip na pasta `C:\PizzariaAgent`.
+4. Clique com o botão direito em `agent.exe` > **Executar como administrador**. Se aparecer **O Windows protegeu o computador**, clique em **Mais informações** e depois em **Executar assim mesmo**. O navegador abre o assistente de configuração.
+5. Cole a configuração copiada no painel (Ctrl+V) e siga as etapas: impressora, página de teste, ajustes e concluir (deixe marcado **Instalar e iniciar como serviço**).
 
-O conector passa a rodar como serviço e liga junto com o computador. Para mudar a configuração depois, use o atalho **Configurar conector de impressora** no menu Iniciar.
+O conector passa a rodar como serviço e liga junto com o computador. Não apague nem mova a pasta `C:\PizzariaAgent`. O passo a passo completo está no `README-INSTALL.md`, dentro do zip.
 
-- **Atualizar:** baixe o `peddi-setup.exe` novo e rode por cima. A configuração é mantida.
-- **Quem instalou pelo zip em `C:\PizzariaAgent`:** rode o `peddi-setup.exe`. Ele traz a configuração e a fila de impressão para a instalação nova.
-- **Desinstalar:** **Configurações > Aplicativos > Peddi**.
-- **Instalação manual (zip):** extraia o `peddi-printer-agent-windows.zip` em `C:\PizzariaAgent` e rode o `agent.exe` como administrador. O passo a passo está no `README-INSTALL.md`, dentro do zip.
+- **Mudar a configuração:** no Prompt de Comando como administrador, `cd C:\PizzariaAgent && agent.exe --setup`.
+- **Atualizar:** pare o serviço "Conector de impressora - Peddi" em `services.msc`, desbloqueie e extraia o zip novo por cima e inicie o serviço de novo. A configuração é mantida.
+- **Desinstalar:** rode `uninstall-windows.bat` como administrador e apague a pasta.
+- **Bloqueado pelo "Controle inteligente de aplicativos"** (Windows 11): o conector ainda não tem assinatura digital. Confira se o zip foi desbloqueado antes de extrair. Se continuar, desative em **Segurança do Windows > Controle de aplicativos e navegador > Controle inteligente de aplicativos**.
 
 ## Instalação no Linux (Ubuntu e derivados)
 
