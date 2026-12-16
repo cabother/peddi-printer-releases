@@ -1,4 +1,4 @@
-AVISOS DE TERCEIROS - Pizzaria System Printer Agent
+AVISOS DE TERCEIROS - Peddi Printer Agent
 ===================================================
 
 Este software inclui os componentes de terceiros abaixo, distribuídos

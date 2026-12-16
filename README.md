@@ -1,6 +1,6 @@
-# Pizzaria System - Conector de impressora
+# Peddi - Conector de impressora
 
-Downloads do Conector de impressora do Pizzaria System. O conector roda no computador da pizzaria (ou do bar/restaurante) e imprime os pedidos do sistema nas impressoras térmicas, inclusive as ligadas no cabo de rede.
+Downloads do Conector de impressora do Peddi. O conector roda no computador da pizzaria (ou do bar/restaurante) e imprime os pedidos do sistema nas impressoras térmicas, inclusive as ligadas no cabo de rede.
 
 Este repositório só publica as versões prontas para instalar. O código-fonte não é público.
 
@@ -73,4 +73,4 @@ Ainda não há versão para macOS.
 
 ## Licença
 
-O conector é software proprietário, licenciado só para uso com o Pizzaria System: veja [LICENSE](LICENSE). Ele inclui componentes de código aberto de terceiros, listados com as respectivas licenças em [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+O conector é software proprietário, licenciado só para uso com o Peddi: veja [LICENSE](LICENSE). Ele inclui componentes de código aberto de terceiros, listados com as respectivas licenças em [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
