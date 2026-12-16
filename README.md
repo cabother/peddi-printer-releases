@@ -8,10 +8,10 @@ Este repositório só publica as versões prontas para instalar. O código-fonte
 
 | Sistema | Arquivo |
 |---|---|
-| Windows 10/11 | [pizza-printer-agent-windows.zip](https://github.com/cabother/printer-agent-releases/releases/latest/download/pizza-printer-agent-windows.zip) |
-| Linux (64 bits) | [agent-linux-amd64](https://github.com/cabother/printer-agent-releases/releases/latest/download/agent-linux-amd64) |
+| Windows 10/11 | [peddi-printer-agent-windows.zip](https://github.com/cabother/peddi-printer-releases/releases/latest/download/peddi-printer-agent-windows.zip) |
+| Linux (64 bits) | [agent-linux-amd64](https://github.com/cabother/peddi-printer-releases/releases/latest/download/agent-linux-amd64) |
 
-Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https://github.com/cabother/printer-agent-releases/releases).
+Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https://github.com/cabother/peddi-printer-releases/releases).
 
 ## Antes de começar
 
@@ -20,7 +20,7 @@ Versões anteriores e o `SHA256SUMS.txt` de cada uma ficam em [Releases](https:/
 
 ## Instalação no Windows
 
-1. Baixe o `pizza-printer-agent-windows.zip` e extraia em `C:\PizzariaAgent`.
+1. Baixe o `peddi-printer-agent-windows.zip` e extraia em `C:\PizzariaAgent`.
 2. Clique com o botão direito em `agent.exe` > **Executar como administrador**. O navegador abre o assistente de configuração.
 3. Cole a configuração copiada no painel (Ctrl+V) e siga as etapas: impressora, página de teste, ajustes e concluir (deixe marcado **Instalar e iniciar como serviço**).
 
